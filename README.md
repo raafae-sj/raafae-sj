@@ -4,7 +4,6 @@ Entrepreneur and founder of **Raafae Industries Group**, working across business
 
 ## What I'm building
 - **Two Wheels One Hustle:** a mechanical venture rebuilding engines and restoring motorbikes, quad bikes and other small motorised vehicles, which grew out of buying, repairing and reselling bikes.
-- **Raafae Scents:** a fragrance venture in development.
 - **Design and manufacturing:** a venture in development covering CAD, prototyping and 3D-printed products.
 
 ## Technical work
