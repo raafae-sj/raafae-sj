@@ -17,9 +17,6 @@ Entrepreneur and founder of **Raafae Industries Group**, working across business
 - [proxmox-web-interface-troubleshooting](https://github.com/raafae-sj/proxmox-web-interface-troubleshooting): a real troubleshooting case study covering API authentication, VM networking, Glances and systemd
 - [rfx-homelab](https://github.com/raafae-sj/rfx-homelab): a homelab-powered AI assistant built on Proxmox and n8n
 
-## Currently
-Documenting what I build, tidying up my repos and learning more about networking and automation.
-
 ## Find me
 - Website: [raafaeindustries.com](https://raafaeindustries.com/)
 - LinkedIn: [linkedin.com/in/raafae-sj](https://www.linkedin.com/in/raafae-sj/)
