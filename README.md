@@ -1,7 +1,5 @@
 # Hi, I'm Raafae
 
-**Building ideas into real-world ventures.**
-
 Entrepreneur and founder of **Raafae Industries Group**, working across business, engineering and technology. I learn by taking things apart, working out how they work and turning that into something practical.
 
 ## What I'm building
